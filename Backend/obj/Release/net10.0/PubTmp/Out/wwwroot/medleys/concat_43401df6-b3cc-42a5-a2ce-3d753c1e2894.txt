@@ -1,0 +1,3 @@
+file 'D:\SongMedley Core\SongMelodey\SongMelodey\wwwroot\clips/clip_2clip.mp3'
+file 'D:\SongMedley Core\SongMelodey\SongMelodey\wwwroot\clips/clip_myFirstClip.mp3'
+file 'D:\SongMedley Core\SongMelodey\SongMelodey\wwwroot\clips/3clip.mp3'

@@ -1,0 +1,106 @@
+/* Home Page Layout */
+.home-page {
+  background-color: var(--bg-color);
+  min-height: 100vh;
+  color: var(--text-color);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: background-color 0.3s;
+}
+
+/* Fixed Header Style */
+.header-fixed {
+  width: 100%;
+  background-color: var(--header-bg);
+  padding: 20px 0;
+  text-align: center;
+  border-bottom: 2px solid var(--accent-color);
+  position: fixed;
+  top: 0;
+  z-index: 1000;
+  transition: background-color 0.3s, border-bottom 0.3s;
+}
+
+.main-title {
+  color: #a855f7;
+  margin: 0;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* Welcome Box */
+.welcome-box {
+  margin-top: 120px;
+  text-align: center;
+  background-color: #1a1a1a;
+  padding: 20px 40px;
+  border-radius: 15px;
+  width: 80%;
+  max-width: 400px;
+}
+
+.welcome-box p {
+  margin: 0;
+  font-size: 14px;
+  color: #ccc;
+}
+
+.welcome-box h5 {
+  margin: 5px 0 0 0;
+  font-size: 20px;
+  color: #fff;
+}
+
+/* Buttons Container */
+.button-container {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 80%;
+  max-width: 400px;
+}
+
+/* --- HOVER EFFECT LOGIC HERE --- */
+
+.action-button {
+  background-color: #1e3a8a; /* Default Blue color */
+  display: flex;
+  align-items: center;
+  padding: 15px 25px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.4s ease; /* Smooth transition for color change */
+  border: 1px solid transparent;
+}
+
+/* Hover: Blue to Orange Change */
+.action-button:hover {
+  background-color: #ff8c00; /* Orange color on hover */
+  transform: translateY(-3px); /* Subtle lift effect */
+  box-shadow: 0 5px 15px rgba(255, 140, 0, 0.4);
+  border: 1px solid white;
+}
+
+.icon-style {
+  font-size: 24px;
+  margin-right: 20px;
+  transition: transform 0.3s ease;
+}
+
+.action-button:hover .icon-style {
+  transform: scale(1.2); /* Icon thoda bada hoga hover par */
+}
+
+.action-button h5 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+/* Click Effect (Active State) */
+.action-button:active {
+  background-color: #e67e22; /* Darker orange when clicked */
+  transform: scale(0.98);
+}

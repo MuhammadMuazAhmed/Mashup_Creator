@@ -1,0 +1,146 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-color);
+  font-family: 'Segoe UI', sans-serif;
+  color: var(--text-color);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* 1. Header */
+.header-fixed {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 60px;
+  background-color: var(--header-bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.back-arrow-btn {
+  position: absolute;
+  left: 15px;
+  background: none;
+  border: none;
+  color: #5d6cc0;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.main-title {
+  color: #5d6cc0;
+  font-size: 18px;
+}
+
+/* 2. Layout */
+.page-container {
+  padding-top: 80px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.content-area {
+  width: 100%;
+  max-width: 400px;
+}
+
+/* Heading on Right */
+.screen-subtitle {
+  color: var(--text-color);
+  font-size: 24px;
+  font-weight: bold;
+  text-align: right;
+  margin-bottom: 25px;
+  padding-right: 15px;
+}
+
+/* 3. Top Row Buttons (Center) */
+.medley-actions {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+.medley-btn {
+  background-color: #7986cb;
+  color: white;
+  border: none;
+  height: 70px;
+  width: 105px;
+  border-radius: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* 4. Hidden Form Styling */
+.medley-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  align-items: center;
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.medley-input-box {
+  background-color: var(--input-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  width: 380px;
+  padding: 15px 20px;
+}
+
+.medley-input {
+  background: none;
+  border: none;
+  color: var(--text-color);
+  width: 100%;
+  outline: none;
+  font-size: 16px;
+}
+
+.desc-area {
+  height: 70px;
+  resize: none;
+}
+
+.dropdown-row {
+  width: 380px;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 10px;
+  color: #ffffff;
+}
+
+/* 5. Bottom Form Buttons */
+.bottom-actions {
+  display: flex;
+  justify-content: space-between;
+  width: 380px;
+  margin-top: 20px;
+}
+
+.pill-btn-medley {
+  background-color: #7986cb;
+  color: white;
+  width: 130px;
+  height: 50px;
+  border: none;
+  border-radius: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}

@@ -1,0 +1,194 @@
+wwwroot\clips\clip_00c89178-b4d4-4d2f-89d5-bc1a7d806643.mp3
+wwwroot\clips\clip_1019d3cd-a236-4e9b-89b2-a45fe6bc718a.mp3
+wwwroot\clips\clip_4df4fa7b-50e6-4e89-8e43-7341eb9c371e.mp3
+wwwroot\clips\clip_7b43bd94-464d-4744-b597-5781f59f4550.mp3
+wwwroot\clips\clip_7ef4bf98-a074-45ba-b1f7-3fb7fff0652d.mp3
+wwwroot\clips\clip_7f7b3761-0a07-4665-add3-da734aee86e9.mp3
+wwwroot\clips\clip_a3432e89-f546-46e4-a660-d7aca3f62f68.mp3
+wwwroot\clips\clip_b83021ed-bfb4-4e0b-93a5-2747d57ec073.mp3
+wwwroot\clips\clip_d1f8c4f9-506e-432f-a412-b1a9d09c5d3c.mp3
+wwwroot\clips\clip_e91d5f5c-e096-4884-a4c7-af5b89edf32c.mp3
+wwwroot\clips\clip_fbdafc9d-0e20-4afa-86a5-70b213900a9f.mp3
+wwwroot\clips\MyClip1_5fcef846-40ba-4eec-a5bc-75bd3b905b00.mp3
+wwwroot\clips\newClip.mp3
+wwwroot\clips\old\50bb03cd-1171-415e-b66c-ad6d1a984106_clip_20251212112607268_6d51f9.mp3
+wwwroot\clips\old\50bb03cd-1171-415e-b66c-ad6d1a984106_clip_20251212113025306_23ddf1.mp3
+wwwroot\clips\old\clip_032e7a4c-b8bb-47ae-94b2-1d3a3aa55bf2.mp3
+wwwroot\clips\old\clip_22875266-8bf6-415b-9593-df8d0f1f4ffa.mp3
+wwwroot\clips\old\clip_31236ee6-bb92-472a-b0ce-fe01057bafd0.mp3
+wwwroot\clips\old\clip_76d58f3a-9928-4441-8575-e6dab48e10f0.mp3
+wwwroot\clips\old\clip_b332e7aa-fb7e-4bdb-82ba-35f4f81b36f3.mp3
+wwwroot\songs\248d8c3d-3459-4017-bbce-f51f7baab755.mp3
+wwwroot\songs\be4ec8f0-27c5-48e2-9668-40c19b1afc91.mp3
+wwwroot\clips\clip_myFirstClip.mp3
+wwwroot\songs\a08bf8d5-0242-4a25-a2a7-80527718a454.mp3
+wwwroot\clips\clip_2clip.mp3
+wwwroot\clips\3clip.mp3
+wwwroot\medleys\concat_43401df6-b3cc-42a5-a2ce-3d753c1e2894.txt
+wwwroot\medleys\medley_3_b309a92d-33fe-4e68-8678-72a47876b794.mp3
+wwwroot\songs\4de77f02-e8de-415b-b788-ab8f8aaf551b.opus
+wwwroot\medleys\concat_e78c2d0b-e7bb-4056-97b9-531b9b8b153e.txt
+wwwroot\medleys\medley_1004_7d671eab-2349-4b6c-9cee-e4e2cf16b06b.mp3
+wwwroot\clips\Clip_7_1774562491313.mp3
+wwwroot\clips\Clip_7_1774562506465.mp3
+wwwroot\clips\Clip_7_1774562508220.mp3
+wwwroot\clips\Clip_7_1774562508435.mp3
+wwwroot\clips\Clip_7_1774562509618.mp3
+wwwroot\clips\Clip_6_1774562765947.mp3
+wwwroot\clips\Clip_6_1774562774718.mp3
+wwwroot\clips\Clip_6_1774562783587.mp3
+wwwroot\clips\Clip_7_1774562603537.mp3
+wwwroot\clips\Clip_7_1774562626438.mp3
+wwwroot\clips\Clip_7_1774562795206.mp3
+wwwroot\clips\Clip_7_1774562900621.mp3
+wwwroot\clips\Clip_7_1774562906023.mp3
+wwwroot\clips\Clip_7_1774562915840.mp3
+wwwroot\clips\Clip_7_1774562922094.mp3
+wwwroot\clips\Clip_7_1774562986082.mp3
+wwwroot\clips\Clip_7_1774562992332.mp3
+wwwroot\clips\Clip_7_1774563100366.mp3
+wwwroot\clips\Clip_7_1774563107110.mp3
+wwwroot\clips\Clip_7_1774563114037.mp3
+wwwroot\clips\Clip_7_1774563125422.mp3
+wwwroot\clips\Clip_7_1774563500288.mp3
+wwwroot\clips\Clip_7_1774563505058.mp3
+wwwroot\clips\Clip_7_1774563512525.mp3
+wwwroot\clips\Clip_7_1774563519146.mp3
+wwwroot\clips\Clip_7_1774563520262.mp3
+wwwroot\clips\Clip_7_1774563521378.mp3
+wwwroot\clips\Clip_7_1774563521579.mp3
+wwwroot\clips\Clip_7_1774563521730.mp3
+wwwroot\clips\Clip_7_1774563521913.mp3
+wwwroot\clips\Clip_5_1774563683710.mp3
+wwwroot\clips\Clip_6_1774563665008.mp3
+wwwroot\clips\Clip_7_1774563522053.mp3
+wwwroot\clips\Clip_7_1774563533417.mp3
+wwwroot\clips\Clip_7_1774563641731.mp3
+wwwroot\clips\Clip_7_1774563701249.mp3
+wwwroot\clips\Clip_6_1774563748266.mp3
+wwwroot\clips\Clip_6_1774563800131.mp3
+wwwroot\clips\Clip_6_1774563811568.mp3
+wwwroot\clips\Clip_7_1774563722173.mp3
+wwwroot\clips\Clip_7_1774563730059.mp3
+wwwroot\clips\Clip_7_1774563737778.mp3
+wwwroot\clips\t1.mp3
+wwwroot\clips\qarz Clip.mp3
+wwwroot\clips\judwaa Clip.mp3
+wwwroot\clips\TrimClipNow.mp3
+wwwroot\clips\TrimClip.mp3
+wwwroot\medleys\concat_8cdaafad-e497-4930-8f44-08ce31424540.txt
+wwwroot\medleys\medley_1133_25269320-c225-4aba-bcee-b07af4f380df.mp3
+wwwroot\medleys\concat_a1f75bcc-81e6-4b79-a458-7283aed59023.txt
+wwwroot\medleys\medley_1133_14ce4485-96e7-45e7-a3bb-a65ba570b030.mp3
+wwwroot\medleys\concat_bb49e0c0-b757-40f8-8f1c-c2256161bba0.txt
+wwwroot\medleys\medley_1135_c05b179b-f11d-4a84-a679-f5bf54cad511.mp3
+wwwroot\medleys\concat_1fcc9547-7389-49f2-b46d-3fc78de8ff5b.txt
+wwwroot\medleys\medley_1136_f983da65-17f0-4a65-bd08-705e485f0da5.mp3
+wwwroot\medleys\concat_65652aaa-9f0c-49b8-a1c7-eefc46cea77f.txt
+wwwroot\medleys\medley_1139_cd2d8170-f6c0-4eea-b904-ba104cc2d116.mp3
+wwwroot\medleys\concat_e9064aaa-eaeb-4571-921d-b31b69537c7a.txt
+wwwroot\medleys\medley_1140_11b313bb-aa93-40f0-8efb-77ccb3b6f34d.mp3
+wwwroot\medleys\concat_2a42cef7-2190-4e69-bd57-305882d5cca7.txt
+wwwroot\medleys\medley_1141_bbfa6804-3479-42eb-ad54-aa8a466a667c.mp3
+wwwroot\medleys\concat_71b0c5f4-b6a3-4f26-9287-20ec984c6e6d.txt
+wwwroot\medleys\medley_1141_9dc6d654-e698-4cc4-971c-69e40a3e356f.mp3
+wwwroot\medleys\concat_68936366-36db-4d6d-9dee-73e70c55013f.txt
+wwwroot\medleys\medley_1144_ab727c47-b9b0-4f70-b8f0-65cfa6b4bf8d.mp3
+wwwroot\medleys\concat_3a9247e7-ac6d-4620-b02e-b975d269ab65.txt
+wwwroot\medleys\concat_83b895a8-0b2c-4b9d-bd3d-7b8f70c8d695.txt
+wwwroot\medleys\medley_1144_303d0a18-45fc-4a02-b443-56bf5ad0fa31.mp3
+wwwroot\medleys\medley_1144_4467221c-a172-4eb1-a1c9-e1d95cc3a210.mp3
+wwwroot\medleys\concat_a587b03e-1250-494c-a07a-67dcc8133279.txt
+wwwroot\medleys\medley_1144_fdfbe49b-883f-4038-a167-e5fe0d711a58.mp3
+wwwroot\medleys\concat_3d513a47-1871-4471-b056-c5a306a05c0d.txt
+wwwroot\medleys\medley_1144_4edd45ac-3d2f-4c9b-81b8-cb4aa1d67417.mp3
+wwwroot\medleys\concat_505a9c05-be90-4762-aa54-717a62c4b9cb.txt
+wwwroot\medleys\medley_1146_c4e8869d-5d6f-4edd-a9b6-c90b6f04a857.mp3
+wwwroot\medleys\concat_235e0085-55d9-46ac-8aab-06d770947c34.txt
+wwwroot\medleys\medley_1149_20302e48-21cf-47fd-a2fe-85b5cf94f699.mp3
+wwwroot\medleys\concat_09aef232-9270-417b-8ff8-b5be4f11e1c5.txt
+wwwroot\medleys\medley_1149_c23881f7-5c7f-4c74-a183-77f26a3061e3.mp3
+wwwroot\medleys\concat_ea4ae927-c0f2-4fa7-bef2-250d92c91ecc.txt
+wwwroot\medleys\medley_1150_9052ebde-4ff1-426a-af10-4d192bf57e26.mp3
+wwwroot\medleys\concat_16d25abc-dd8f-464a-a80d-109abea0f36e.txt
+wwwroot\medleys\medley_1151_50776cdd-788b-430c-b73c-ebf00713b84e.mp3
+wwwroot\medleys\concat_c5160e7a-fde8-4b48-a353-ff7f3795961f.txt
+wwwroot\medleys\medley_1151_de62550d-fd47-483c-a976-00e47a32efd7.mp3
+wwwroot\medleys\concat_25e2904b-8db9-46da-b6fb-bd611bb61a23.txt
+wwwroot\medleys\medley_1151_e3c921da-63b5-4811-8b95-ba873ee53487.mp3
+wwwroot\medleys\concat_24036384-3b94-4287-a191-b07f2b714055.txt
+wwwroot\medleys\medley_1152_77f85d9e-546f-4c8c-ab2d-c9303ad42353.mp3
+wwwroot\medleys\concat_4e2d6968-b93a-4d73-8802-30c348904ee3.txt
+wwwroot\medleys\medley_1152_968fd453-4ffa-4aa2-aad1-ff8166c84f6b.mp3
+wwwroot\medleys\concat_0a454848-7bbc-4f4c-980a-48b7d243af40.txt
+wwwroot\medleys\medley_1153_b2c21ba8-3457-40e0-ab45-919e303c5112.mp3
+wwwroot\medleys\concat_a713054e-4864-4572-afb1-c5cda3aa0e88.txt
+wwwroot\medleys\medley_1153_8f4e46a1-152c-42dd-b341-c78176baa009.mp3
+wwwroot\medleys\concat_3d68549b-fba6-418f-9e93-c6d0290119ba.txt
+wwwroot\medleys\medley_1153_faff37c9-49b6-49c4-a049-5a6394239f18.mp3
+wwwroot\medleys\concat_ac60341d-caa0-495d-9e9e-165235b8a124.txt
+wwwroot\medleys\medley_1153_a525e5e8-221e-486f-becd-89cfbe1cc8dd.mp3
+wwwroot\medleys\concat_f9c50877-f51b-4d7c-a009-50b427d12200.txt
+wwwroot\medleys\medley_1154_4ab3efb3-ff9f-4ec1-bb82-dd34b476eaa5.mp3
+wwwroot\clips\TrimClip1.mp3
+wwwroot\medleys\concat_ec1b1f53-5992-44ec-87ae-e15c2ee662a3.txt
+wwwroot\medleys\medley_1157_28ecdd94-8bd4-42cd-98ad-46296062832d.mp3
+wwwroot\clips\PehlaClip.mp3
+wwwroot\clips\DusraClip.mp3
+wwwroot\medleys\concat_50a3ff5f-afab-47a2-8a58-d1218b846ae0.txt
+wwwroot\medleys\medley_1158_16fb62e2-82d1-49c4-ac83-8793e4844509.mp3
+wwwroot\clips\TesraClip.mp3
+wwwroot\clips\ChoothaClip.mp3
+wwwroot\clips\Panchwa.mp3
+wwwroot\clips\C1.mp3
+wwwroot\clips\c2.mp3
+wwwroot\clips\C4.mp3
+wwwroot\clips\C5.mp3
+wwwroot\clips\C.mp3
+wwwroot\clips\Cc.mp3
+wwwroot\clips\Trstclip.mp3
+wwwroot\clips\Check.mp3
+wwwroot\clips\Testing.mp3
+wwwroot\clips\Test.mp3
+wwwroot\clips\FirstClip.mp3
+wwwroot\clips\SecondClip.mp3
+wwwroot\medleys\concat_f8b35033-3c00-414f-9bda-e98b342c0f1a.txt
+wwwroot\medleys\medley_1167_d6c8cf29-c75f-4b0b-90c5-55d337439d43.mp3
+wwwroot\medleys\concat_d9583d1f-8c96-4d4f-a036-7ec43bcf7acb.txt
+wwwroot\medleys\medley_1167_29030ddb-3fd5-414c-8956-549b3deb4b9b.mp3
+wwwroot\medleys\concat_a16edc14-a381-49c1-bc91-1c549361bdd6.txt
+wwwroot\medleys\medley_1167_8e07d853-b9d3-49ed-a7d6-5ab38fceccd3.mp3
+D:\SongMedley Core\SongMelodey\SongMelodey\wwwroot\medleys\concat_43401df6-b3cc-42a5-a2ce-3d753c1e2894.txt
+D:\SongMedley Core\SongMelodey\SongMelodey\wwwroot\medleys\concat_e78c2d0b-e7bb-4056-97b9-531b9b8b153e.txt
+D:\SongMedley Core\SongMelodey\SongMelodey\wwwroot\medleys\concat_8cdaafad-e497-4930-8f44-08ce31424540.txt
+D:\SongMedley Core\SongMelodey\SongMelodey\wwwroot\medleys\concat_a1f75bcc-81e6-4b79-a458-7283aed59023.txt
+D:\SongMedley Core\SongMelodey\SongMelodey\wwwroot\medleys\concat_bb49e0c0-b757-40f8-8f1c-c2256161bba0.txt
+D:\SongMedley Core\SongMelodey\SongMelodey\wwwroot\medleys\concat_1fcc9547-7389-49f2-b46d-3fc78de8ff5b.txt
+D:\SongMedley Core\SongMelodey\SongMelodey\wwwroot\medleys\concat_65652aaa-9f0c-49b8-a1c7-eefc46cea77f.txt
+D:\SongMedley Core\SongMelodey\SongMelodey\wwwroot\medleys\concat_e9064aaa-eaeb-4571-921d-b31b69537c7a.txt
+D:\SongMedley Core\SongMelodey\SongMelodey\wwwroot\medleys\concat_2a42cef7-2190-4e69-bd57-305882d5cca7.txt
+D:\SongMedley Core\SongMelodey\SongMelodey\wwwroot\medleys\concat_71b0c5f4-b6a3-4f26-9287-20ec984c6e6d.txt
+D:\SongMedley Core\SongMelodey\SongMelodey\wwwroot\medleys\concat_68936366-36db-4d6d-9dee-73e70c55013f.txt
+D:\SongMedley Core\SongMelodey\SongMelodey\wwwroot\medleys\concat_3a9247e7-ac6d-4620-b02e-b975d269ab65.txt
+D:\SongMedley Core\SongMelodey\SongMelodey\wwwroot\medleys\concat_83b895a8-0b2c-4b9d-bd3d-7b8f70c8d695.txt
+D:\SongMedley Core\SongMelodey\SongMelodey\wwwroot\medleys\concat_a587b03e-1250-494c-a07a-67dcc8133279.txt
+D:\SongMedley Core\SongMelodey\SongMelodey\wwwroot\medleys\concat_3d513a47-1871-4471-b056-c5a306a05c0d.txt
+D:\SongMedley Core\SongMelodey\SongMelodey\wwwroot\medleys\concat_505a9c05-be90-4762-aa54-717a62c4b9cb.txt
+D:\SongMedley Core\SongMelodey\SongMelodey\wwwroot\medleys\concat_235e0085-55d9-46ac-8aab-06d770947c34.txt
+D:\SongMedley Core\SongMelodey\SongMelodey\wwwroot\medleys\concat_09aef232-9270-417b-8ff8-b5be4f11e1c5.txt
+D:\SongMedley Core\SongMelodey\SongMelodey\wwwroot\medleys\concat_ea4ae927-c0f2-4fa7-bef2-250d92c91ecc.txt
+D:\SongMedley Core\SongMelodey\SongMelodey\wwwroot\medleys\concat_16d25abc-dd8f-464a-a80d-109abea0f36e.txt
+D:\SongMedley Core\SongMelodey\SongMelodey\wwwroot\medleys\concat_c5160e7a-fde8-4b48-a353-ff7f3795961f.txt
+D:\SongMedley Core\SongMelodey\SongMelodey\wwwroot\medleys\concat_25e2904b-8db9-46da-b6fb-bd611bb61a23.txt
+D:\SongMedley Core\SongMelodey\SongMelodey\wwwroot\medleys\concat_24036384-3b94-4287-a191-b07f2b714055.txt
+D:\SongMedley Core\SongMelodey\SongMelodey\wwwroot\medleys\concat_4e2d6968-b93a-4d73-8802-30c348904ee3.txt
+D:\SongMedley Core\SongMelodey\SongMelodey\wwwroot\medleys\concat_0a454848-7bbc-4f4c-980a-48b7d243af40.txt
+D:\SongMedley Core\SongMelodey\SongMelodey\wwwroot\medleys\concat_a713054e-4864-4572-afb1-c5cda3aa0e88.txt
+D:\SongMedley Core\SongMelodey\SongMelodey\wwwroot\medleys\concat_3d68549b-fba6-418f-9e93-c6d0290119ba.txt
+D:\SongMedley Core\SongMelodey\SongMelodey\wwwroot\medleys\concat_ac60341d-caa0-495d-9e9e-165235b8a124.txt
+D:\SongMedley Core\SongMelodey\SongMelodey\wwwroot\medleys\concat_f9c50877-f51b-4d7c-a009-50b427d12200.txt
+D:\SongMedley Core\SongMelodey\SongMelodey\wwwroot\medleys\concat_ec1b1f53-5992-44ec-87ae-e15c2ee662a3.txt
+D:\SongMedley Core\SongMelodey\SongMelodey\wwwroot\medleys\concat_50a3ff5f-afab-47a2-8a58-d1218b846ae0.txt
+D:\SongMedley Core\SongMelodey\SongMelodey\wwwroot\medleys\concat_f8b35033-3c00-414f-9bda-e98b342c0f1a.txt
+D:\SongMedley Core\SongMelodey\SongMelodey\wwwroot\medleys\concat_d9583d1f-8c96-4d4f-a036-7ec43bcf7acb.txt
+D:\SongMedley Core\SongMelodey\SongMelodey\wwwroot\medleys\concat_a16edc14-a381-49c1-bc91-1c549361bdd6.txt

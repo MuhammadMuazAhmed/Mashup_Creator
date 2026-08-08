@@ -1,0 +1,185 @@
+.library-page {
+  background-color: var(--bg-color);
+  min-height: 100vh;
+  color: var(--text-color);
+  padding-top: 80px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* Updated Header to include Arrow on the left */
+.header-fixed {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: var(--header-bg);
+  padding: 15px 0;
+  display: flex;
+  justify-content: center; 
+  align-items: center;
+  border-bottom: 2px solid var(--accent-color);
+  z-index: 1000;
+  transition: background-color 0.3s, border-bottom 0.3s;
+}
+
+.back-arrow {
+  position: absolute; 
+  left: 20px;
+  font-size: 24px;
+  color: var(--accent-color);
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.main-title {
+  color: #a855f7;
+  margin: 0;
+  font-size: 22px;
+}
+
+/* Content Area remains centered and short */
+.library-main-content {
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.page-heading {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 20px;
+}
+
+.lib-input {
+  width: 100%;
+  padding: 12px;
+  background-color: var(--input-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  color: var(--text-color);
+  margin-bottom: 20px;
+  box-sizing: border-box;
+}
+
+.lib-dropdown {
+  width: 100%;
+  padding: 15px;
+  background-color: #1e5a5a; 
+  color: white;
+  border-radius: 8px;
+  border: none;
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+
+.results-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* --- SIRF YAHAN CHANGE KIYA HAI --- */
+.action-btn {
+  background-color: #1e3a8a; /* Default Blue as per your requirement */
+  color: white;
+  border: 1px solid #555;
+  padding: 7px 12px;
+  border-radius: 5px;
+  margin-left: 8px;
+  font-size: 11px;
+  cursor: pointer;
+  transition: background-color 0.3s ease; /* Smooth hover transition */
+}
+
+.action-btn:hover {
+  background-color: #ff8c00; /* Blue se Orange ho jayega */
+  border-color: #ffffff;
+}
+/* ---------------------------------- */
+
+.results-panel {
+  margin-top: 20px;
+  background-color: var(--card-bg);
+  border-radius: 12px;
+  min-height: 250px;
+  padding: 20px;
+  border: 1px solid var(--border-color);
+  text-align: center;
+}
+
+.empty-placeholder {
+  color: #444;
+  margin-top: 80px;
+}
+
+.songs-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  text-align: left;
+}
+
+.song-item {
+  display: flex;
+  align-items: center;
+  background-color: var(--input-bg);
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border-color);
+  transition: transform 0.2s, background-color 0.3s;
+}
+
+.song-item:hover {
+  transform: scale(1.02);
+  border-color: #a855f7;
+}
+
+.song-icon-container {
+  margin-right: 15px;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background-color: var(--header-bg);
+  border: 1px solid var(--border-color);
+  flex-shrink: 0;
+}
+
+.play-btn-lib {
+  background: none;
+  border: none;
+  color: var(--accent-color);
+  font-size: 20px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  transition: transform 0.2s, color 0.2s;
+}
+
+.play-btn-lib:hover {
+  transform: scale(1.2);
+  color: #ff8c00;
+}
+
+.song-details {
+  flex: 1;
+}
+
+.song-name {
+  margin: 0;
+  font-weight: bold;
+  font-size: 16px;
+  color: #fff;
+}
+
+.song-artist {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: #888;
+}

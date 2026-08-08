@@ -1,0 +1,128 @@
+* {
+  box-sizing: border-box !important;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: 'Segoe UI', sans-serif;
+  overflow-x: hidden;
+}
+
+/* Header & Back Button Fix */
+.header-fixed {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 60px;
+  background-color: var(--header-bg);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 1px solid var(--border-color);
+  transition: background-color 0.3s, border-color 0.3s;
+}
+
+.back-arrow-corner {
+  position: absolute;
+  left: 15px; /* Corner lock */
+  background: none;
+  border: none;
+  color: var(--accent-color);
+  font-size: 30px;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.main-title {
+  color: #5d6cc0; /* Keeping original brand color for title */
+  font-size: 18px;
+  font-weight: 500;
+}
+
+/* Page Layout */
+.setting-page {
+  padding-top: 100px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Centered Heading */
+.heading-container {
+  width: 380px;
+  max-width: 90%;
+  text-align: center;
+  margin-bottom: 50px; /* Heading aur boxes ka gap */
+}
+
+.page-title {
+  color: var(--text-color);
+  font-size: 28px;
+  font-weight: 600;
+}
+
+/* THE BOX FIX - Matching Home Screen perfectly */
+.rounded-box {
+  background-color: var(--box-bg) !important;
+  border-radius: 15px;
+  
+  /* Size matching Home Page */
+  width: 380px !important; 
+  max-width: 90%;
+  height: 65px; /* Sleek height like home buttons */
+  
+  padding: 0 20px;
+  display: flex !important;
+  align-items: center;
+  
+  /* Spacing between boxes */
+  margin-bottom: 20px; 
+  
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.rounded-box:active {
+  transform: scale(0.98);
+}
+
+.toggle-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.label-text {
+  color: #ffffff; /* Always white because it's on a blue/purple box */
+  font-size: 17px;
+  font-weight: 600;
+}
+
+/* Toggle Buttons */
+.btn {
+  padding: 6px 15px;
+  font-size: 13px;
+  font-weight: bold;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  min-width: 65px;
+  transition: all 0.3s;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.btn.on { background-color: #4CAF50; color: white; }
+.btn.off { background-color: #666; color: white; }
+
+.version-text {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 14px;
+}
