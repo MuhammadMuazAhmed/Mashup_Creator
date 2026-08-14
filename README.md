@@ -4,7 +4,7 @@ SongMelodey is a full-stack web application for creating, editing, and exporting
 
 ## What this project does
 
-The app combines a React frontend with an ASP.NET Core backend to provide a simple music-creation workflow:
+This app combines a React frontend with an ASP.NET Core backend to provide a simple music-creation workflow:
 
 - User authentication and account creation
 - Song upload and metadata management
